@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "PowerShell(Get-ChildItem -Recurse -Name \"C:\\\\Users\\\\User\\\\Desktop\\\\Moviebot\" | Where-Object { $_ -notmatch \"node_modules|__pycache__|\\\\.git\" } | Sort-Object)",
+      "PowerShell(New-Item *)",
+      "Bash(pnpm tsc *)",
+      "Bash(npx tsc *)",
+      "Bash(uvicorn backend.api.main:app --port 8000)",
+      "Bash(findstr \":8000\")",
+      "Bash(taskkill *)",
+      "PowerShell(Stop-Process *)",
+      "Bash(python scripts/run_enrichment.py --rpm 28 --log-level INFO)",
+      "Bash(echo \"Enrichment started \\(PID $!\\)\")",
+      "Bash(kill 491)",
+      "Bash(.\\\\venv\\\\Scripts\\\\python.exe -m pip install -e \".[dev]\" -q)"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+from __future__ import annotations
+
+# Seed vocabulary of ~80 common cinematic themes.
+# The enrichment LLM is nudged toward these but may invent new ones.
+# Invented themes are logged to data/cache/new_themes.log for periodic review.
+CINEMATIC_THEMES: list[str] = [
+    # --- Personal transformation ---
+    "redemption and second chances",
+    "coming of age and loss of innocence",
+    "identity crisis and self-discovery",
+    "moral corruption and descent into darkness",
+    "addiction and the struggle for recovery",
+    "grief processing and acceptance",
+    "revenge and the price it demands",
+    "forgiveness as an act of strength",
+    "ambition overriding ethics",
+    "survivor guilt",
+    # --- Relationships ---
+    "found family forged through adversity",
+    "obsessive romantic love becoming destructive",
+    "forbidden love across social divides",
+    "loyalty tested by betrayal",
+    "mentor shaping a protégé",
+    "parent-child estrangement and reconciliation",
+    "sibling rivalry and jealousy",
+    "sacrifice for the people you love",
+    "toxic codependency",
+    "friendship under extreme pressure",
+    # --- Society and power ---
+    "corruption rotting institutions from within",
+    "class struggle and economic inequality",
+    "systemic racism and its human cost",
+    "immigration and the search for belonging",
+    "war and its moral corruption of soldiers",
+    "political oppression and resistance",
+    "capitalism and unchecked greed",
+    "vigilante justice outside broken systems",
+    "organized crime and familial loyalty",
+    "whistleblowing and moral courage",
+    "media manipulation and manufactured truth",
+    "colonialism and cultural erasure",
+    "the failure of the american dream",
+    "female agency against patriarchal control",
+    "toxic masculinity and its victims",
+    "social conformity versus authentic individuality",
+    # --- Existential and philosophical ---
+    "artificial intelligence questioning its own consciousness",
+    "reality versus illusion and perception",
+    "determinism versus free will",
+    "good and evil as internal forces",
+    "survival and the will to endure",
+    "man versus indifferent nature",
+    "nihilism and search for meaning",
+    "the unreliability of memory",
+    "aging mortality and legacy",
+    "loneliness in a crowded modern world",
+    # --- Journeys and quests ---
+    "the classic hero's journey",
+    "road trip as vehicle for self-discovery",
+    "heist requiring meticulous planning and team trust",
+    "escape from unjust confinement",
+    "pursuit of justice against the powerful",
+    "search for hidden truth",
+    "post-apocalyptic survival and rebuilding",
+    "wrongful imprisonment",
+    # --- Psychological ---
+    "paranoia and conspiracy closing in",
+    "mental illness and its stigma",
+    "trauma and PTSD shaping behavior",
+    "obsession and perfectionism as self-destruction",
+    "the duality of human nature",
+    "fear of the unknown other",
+    "childhood trauma with long-term consequences",
+    # --- Science fiction and speculative ---
+    "dystopian control of the individual",
+    "first contact with alien intelligence",
+    "space exploration and profound isolation",
+    "time travel and its unintended consequences",
+    "genetic engineering raising ethical questions",
+    "technology as existential threat",
+    "simulation of reality",
+    # --- Crime and thriller ---
+    "serial killer psychology and the detective who mirrors it",
+    "con artist and the long deception",
+    "investigation uncovering systemic evil",
+    # --- Miscellaneous ---
+    "artist's struggle for recognition and integrity",
+    "sport as metaphor for broader life struggle",
+    "crisis of religious faith",
+    "environmental catastrophe and human culpability",
+    "mythology and folklore made visceral",
+    "cultural clash between tradition and modernity",
+    "economic desperation driving illegal acts",
+    "war trauma and failed reintegration into civilian life",
+]
+
+THEME_SET: set[str] = set(CINEMATIC_THEMES)

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q01",
+    "query": "wrongful imprisonment and redemption through unlikely friendship",
+    "expected_tmdb_ids": [278, 497],
+    "notes": "Shawshank Redemption (278), The Green Mile (497)"
+  },
+  {
+    "id": "q02",
+    "query": "elaborate heist planned by an expert team in a city",
+    "expected_tmdb_ids": [161, 949, 27205],
+    "notes": "Ocean's Eleven (161), Heat (949), Inception (27205)"
+  },
+  {
+    "id": "q03",
+    "query": "non-linear storytelling fragmented memory and identity",
+    "expected_tmdb_ids": [77, 680],
+    "notes": "Memento (77), Pulp Fiction (680)"
+  },
+  {
+    "id": "q04",
+    "query": "post-apocalyptic world where survivors form an unlikely family",
+    "expected_tmdb_ids": [76341, 13190],
+    "notes": "Mad Max: Fury Road (76341), The Road (13190)"
+  },
+  {
+    "id": "q05",
+    "query": "coming of age story about friendship loss of innocence and growing up",
+    "expected_tmdb_ids": [568, 9032],
+    "notes": "Stand By Me (568), The Breakfast Club (9032)"
+  },
+  {
+    "id": "q06",
+    "query": "organized crime family loyalty and brutal betrayal",
+    "expected_tmdb_ids": [238, 240, 769],
+    "notes": "The Godfather (238), Godfather Part II (240), GoodFellas (769)"
+  },
+  {
+    "id": "q07",
+    "query": "psychological thriller unreliable narrator distorted reality",
+    "expected_tmdb_ids": [77, 11324, 107402],
+    "notes": "Memento (77), Shutter Island (11324), Black Swan (107402)"
+  },
+  {
+    "id": "q08",
+    "query": "artificial intelligence developing consciousness and questioning humanity",
+    "expected_tmdb_ids": [264644, 152601, 335984],
+    "notes": "Ex Machina (264644), Her (152601), Blade Runner 2049 (335984)"
+  },
+  {
+    "id": "q09",
+    "query": "war and the moral corruption and trauma it inflicts on soldiers",
+    "expected_tmdb_ids": [28, 578, 600],
+    "notes": "Apocalypse Now (28), Platoon (578), Full Metal Jacket (600)"
+  },
+  {
+    "id": "q10",
+    "query": "space exploration isolation and longing for home",
+    "expected_tmdb_ids": [157336, 286217, 49047],
+    "notes": "Interstellar (157336), The Martian (286217), Gravity (49047)"
+  },
+  {
+    "id": "q11",
+    "query": "brilliant tormented mind battling mental illness and perception of reality",
+    "expected_tmdb_ids": [453, 11324, 107402],
+    "notes": "A Beautiful Mind (453), Shutter Island (11324), Black Swan (107402)"
+  },
+  {
+    "id": "q12",
+    "query": "vigilante operating outside the law against a corrupt system",
+    "expected_tmdb_ids": [155, 752],
+    "notes": "The Dark Knight (155), V for Vendetta (752)"
+  },
+  {
+    "id": "q13",
+    "query": "obsessive romantic love destroying both partners",
+    "expected_tmdb_ids": [38, 210577],
+    "notes": "Eternal Sunshine of the Spotless Mind (38), Gone Girl (210577)"
+  },
+  {
+    "id": "q14",
+    "query": "survival and endurance against an extreme hostile environment",
+    "expected_tmdb_ids": [286217, 49047, 76341, 281957],
+    "notes": "The Martian (286217), Gravity (49047), Mad Max (76341), The Revenant (281957)"
+  },
+  {
+    "id": "q15",
+    "query": "corruption and systemic injustice exposed by one person willing to fight",
+    "expected_tmdb_ids": [278, 497, 155],
+    "notes": "Shawshank (278), The Green Mile (497), The Dark Knight (155)"
+  }
+]
